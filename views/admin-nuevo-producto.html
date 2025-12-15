@@ -1,0 +1,41 @@
+<div class="admin-container">
+    <div class="form-card">
+        <h2>🛠️ Crear Nuevo Producto</h2>
+        
+        <form action="/admin/productos/crear" method="POST" enctype="multipart/form-data">
+            
+            <div class="campo">
+                <label>Nombre del Producto</label>
+                <input type="text" name="nombre" required placeholder="Ej: Laptop Gamer X500">
+            </div>
+
+            <div class="row"> <div class="campo miti">
+                    <label>Precio ($)</label>
+                    <input type="number" name="precio" required placeholder="0.00">
+                </div>
+
+                <div class="campo miti">
+                    <label>Categoría</label>
+                    <select name="categoria">
+                        <option value="Electrónica">Electrónica</option>
+                        <option value="Accesorios">Accesorios</option>
+                        <option value="Hogar">Hogar</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="campo">
+                <label>Foto del Producto</label>
+                <div class="file-upload-wrapper">
+                    <input type="file" name="imagen" accept="image/*" required>
+                    <small>Formatos: JPG, PNG, GIF</small>
+                </div>
+            </div>
+
+            <div class="acciones">
+                <button type="submit" class="btn-primary">💾 Guardar Producto</button>
+                <a href="/" class="btn-cancel">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</div>

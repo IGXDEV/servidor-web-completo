@@ -1,0 +1,13 @@
+{
+  "name": "servidor-web-completo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "logger.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

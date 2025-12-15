@@ -1,0 +1,23 @@
+<h2>{{titulo}}</h2>
+
+{{#if filtros}}
+<div class="filtros-activos">
+  <h3>Filtros activos (Mira la URL):</h3>
+  <p>Estás filtrando productos.</p>
+</div>
+{{/if}}
+
+<div class="productos-grid">
+  {{#each productos}}
+  <div class="producto-card">
+    <h3>{{nombre}}</h3>
+    <p class="precio">${{precio}}</p>
+    <p class="categoria">{{categoria}}</p>
+    <a href="/productos/{{id}}" class="btn-primary">Ver Detalles</a>
+  </div>
+  {{/each}}
+</div>
+
+{{#if productos}}
+<p>Total: {{totalProductos}} productos</p>
+{{/if}}

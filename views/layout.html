@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{titulo}} - Mi Tienda</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="nav-container">
+        <h1>🛍️ Mi Tienda</h1>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/productos">Productos</a></li>
+          
+          {{#if usuario}}
+            <li><span style="color: #fbbf24;">Hola, {{usuario.username}}</span></li>
+            <li><a href="/logout" style="background: rgba(255,255,255,0.2);">Salir</a></li>
+          {{/if}}
+          
+          {{#if usuario}}
+            {{/if}} 
+          <li><a href="/login">🔑 Login</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main>
+    {{{content}}}
+  </main>
+  <footer>
+    <p>&copy; 2024 Mi Tienda Online. Todos los derechos reservados.</p>
+  </footer>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

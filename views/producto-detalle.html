@@ -1,0 +1,57 @@
+<div class="seccion-comentarios" style="margin-top: 40px; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+    
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h3 style="margin: 0;">📢 Opiniones de los usuarios</h3>
+        </div>
+
+    <div class="lista-comentarios">
+        {{#if comentarios}}
+            {{#each comentarios}}
+                <div class="comentario-card" style="border-bottom: 1px solid #eee; padding: 15px 0;">
+                    <div style="display: flex; justify-content: space-between;">
+                        <strong>{{usuario}}</strong>
+                        <small style="color: #888;">{{fecha}}</small>
+                    </div>
+                    <p style="margin-top: 5px; color: #555;">{{texto}}</p>
+                </div>
+            {{/each}}
+        {{/if}}
+
+        {{#if !comentarios}}
+            <div style="text-align: center; padding: 30px; background: #f8f9fa; border-radius: 8px; color: #666;">
+                <p style="font-size: 24px; margin-bottom: 10px;">💬</p>
+                <p>Nadie ha opinado sobre este producto todavía.</p>
+                <p><strong>¡Tu opinión podría ser la primera!</strong></p>
+            </div>
+        {{/if}}
+    </div>
+
+    <div style="margin-top: 30px; border-top: 2px solid #f0f0f0; padding-top: 20px;">
+        
+        {{#if usuario}}
+            <div class="form-box">
+                <h4 style="margin-bottom: 15px;">✍️ Deja tu reseña, {{usuario.username}}</h4>
+                <form action="/productos/{{id}}/comentar" method="POST">
+                    <textarea 
+                        name="comentario" 
+                        rows="3" 
+                        required 
+                        placeholder="Comparte tu experiencia con este producto..."
+                        style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; resize: vertical;"
+                    ></textarea>
+                    <div style="text-align: right; margin-top: 10px;">
+                        <button type="submit" class="btn-primary" style="padding: 10px 20px;">Publicar Comentario</button>
+                    </div>
+                </form>
+            </div>
+        {{/if}}
+
+        {{#if !usuario}}
+            <div class="login-prompt" style="text-align: center; background: #eef2ff; padding: 20px; border-radius: 8px; border: 1px solid #c7d2fe;">
+                <p style="color: #3730a3; margin-bottom: 10px;">🔒 Para proteger la calidad de las opiniones, necesitas identificarte.</p>
+                <a href="/login" class="btn-primary" style="text-decoration: none;">Iniciar Sesión para Comentar</a>
+            </div>
+        {{/if}}
+
+    </div>
+</div>

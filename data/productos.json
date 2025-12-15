@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Gaming",
+    "precio": 1200,
+    "categoria": "Electrónica"
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse Inalámbrico",
+    "precio": 50,
+    "categoria": "Accesorios",
+    "comentarios": [
+      {
+        "usuario": "Admin",
+        "texto": "genial",
+        "fecha": "14/12/2025"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Teclado Mecánico",
+    "precio": 150,
+    "categoria": "Accesorios"
+  },
+  {
+    "id": 4,
+    "nombre": "Monitor 27 Pulgadas",
+    "precio": 300,
+    "categoria": "Electrónica"
+  }
+]
